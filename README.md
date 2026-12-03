@@ -13,3 +13,10 @@ Die neueste Version steht immer unter **Releases → Latest**:
 | `latest.json` | Update-Information für die Boxen (signiert) |
 
 Alle Pakete sind mit dem Update-Schlüssel von WAGRAM/IO signiert; die Boxen installieren nur passend signierte Pakete.
+
+## Raspberry Pi
+
+SD-Karten-Image (immer die aktuelle Grundversion, die Box aktualisiert sich danach selbst):
+https://github.com/wagramio/knx-foresight-releases/releases/download/pi-image/KNX-Foresight-Raspberry-Pi.img.xz
+
+Mit dem Raspberry Pi Imager schreiben: Gerät Raspberry Pi 4/5 › Betriebssystem „Eigenes Image“ › Datei wählen.
