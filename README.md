@@ -7,10 +7,11 @@ Die neueste Version steht immer unter **Releases → Latest**:
 | Datei | Wofür |
 |---|---|
 | `KNX-Foresight-<Version>-mac-universal.zip` | Mac-App (macOS 12 oder neuer), von Apple notarisiert |
-| `KNX-Foresight-<Version>-windows-x64.zip` | Windows-App (Testversion) |
 | `KNX-Foresight-Raspberry-Pi-<Version>.img.xz` | SD-Karten-Image für Raspberry Pi 4/5 (mit dem Raspberry Pi Imager schreiben) |
 | `kfn-box-<Version>-linux-arm64` | Box für Raspberry Pi (Selbst-Update) |
 | `latest.json` | Update-Information für die Boxen (signiert) |
+
+Windows: KNX Foresight gibt es für Windows nur über den Microsoft Store (Updates macht der Store).
 
 Alle Pakete sind mit dem Update-Schlüssel von WAGRAM/IO signiert; die Boxen installieren nur passend signierte Pakete.
 
